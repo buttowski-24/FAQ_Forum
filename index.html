@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>FAQ Forum</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="sidebar" aria-label="FAQ forum">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">F</div>
+          <div>
+            <h1>FAQ Forum</h1>
+            <p>Shared knowledge base</p>
+          </div>
+        </div>
+      </aside>
+
+      <main class="content">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Internal FAQ Library</p>
+            <h2 id="pageTitle">Frequently Asked Questions</h2>
+          </div>
+          <div class="search-wrap">
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path d="m21 21-4.35-4.35m1.35-5.65a7 7 0 1 1-14 0 7 7 0 0 1 14 0Z"></path>
+            </svg>
+            <input id="searchInput" type="search" placeholder="Search questions, answers, tags..." autocomplete="off">
+          </div>
+        </header>
+
+        <section class="summary-strip" aria-label="FAQ summary">
+          <div>
+            <span id="faqCount">0</span>
+            <p>FAQs</p>
+          </div>
+          <div>
+            <span id="resultCount">0</span>
+            <p>Visible Results</p>
+          </div>
+        </section>
+
+        <section id="faqList" class="faq-list" aria-live="polite"></section>
+      </main>
+    </div>
+
+    <template id="faqTemplate">
+      <article class="faq-card">
+        <button class="faq-question" type="button" aria-expanded="false">
+          <span class="question-content">
+            <span class="question-text"></span>
+            <span class="tag-row"></span>
+          </span>
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <path d="m6 9 6 6 6-6"></path>
+          </svg>
+        </button>
+        <div class="faq-answer" hidden>
+          <div class="answer-text"></div>
+          <div class="image-grid"></div>
+        </div>
+      </article>
+    </template>
+
+    <script src="app.js?v=4"></script>
+  </body>
+</html>

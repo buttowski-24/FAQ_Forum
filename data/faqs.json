@@ -1,0 +1,134 @@
+{
+  "faqs": [
+    {
+      "question": "There is space issue occurred during copy/paste. For example, if i copy the highlighted author name and paste in to notepad, we got extra white space. Refer below screenshot. Why the extra space comes here? Could you please get confirmation from InDesign team to ignore.\r<i>Note:</i> This is not a font clash related error.",
+      "answer": "This issue occurs when special characters present in word from InDesign file. The same issue was faced in earlier title 1971 (Indexing issue).\rWe have already raised this issue to forum, but not received any proper solution. They informed to disable Ligature but not resolved. Then they were asking for file.",
+      "tags": ["Special Characters", "Spacing", "validation"],
+      "images": [
+        {
+          "src": "./data/Images/Blm_01.png",
+          "alt": "Spacing issue while copying.",
+          "caption": "Spacing issue while copying."
+        }
+      ]
+    },
+    {
+      "question": "The below character is not rendered properly while copy/paste. Please check with InDesign team and get the confirmation.",
+      "answer": "When I copy content and paste it into Notepad, some characters appear to be missing or are not displayed correctly. However, the issue does not occur when I paste the same content into other text editors such as Notepad++ or Visual Studio Code, where all characters are shown properly. Additionally, if I convert the content into a <b>.rtf (Rich Text Format)</b> file, the text is displayed without any missing characters. This indicates that the original content is intact, and the problem is specific to how Notepad interprets or renders the text, likely due to encoding or character support limitations.",
+      "tags": ["Junk", "Smiley", "Character"],
+      "images": [
+        {
+          "src": "./data/Images/Blm_02.png",
+          "alt": "Spacing issue while copying.",
+          "caption": "Spacing issue while copying."
+        }
+      ]
+    },
+    {
+      "question": "When the content was imported into Adobe InDesign, the endnote numbering appeared as a continuous sequence throughout the document. However, in the original Microsoft Word file, the endnotes were set up to restart numbering at each section. This indicates that the section-based endnote configuration in Word was not preserved during the import process into InDesign.",
+      "answer": "Upon reviewing the Microsoft Word file, it was found that all endnotes were placed within the same section, which caused the numbering to continue instead of restarting as expected. To resolve this, the section settings were corrected by properly dividing the document into separate sections. After making these changes, the file was reprocessed, ensuring that the endnote numbering restarted correctly for each section.",
+      "tags": ["Endnote", "Sequence", "Section-wise"],
+      "images": []
+    },
+    {
+      "question": "CMYK White is overprinting (Text)\rAs discussed, in the P1 Master Page of the Adobe InDesign file, the white text has the <i>Overprint Fill</i> option enabled. This setting causes the white text to overprint instead of knocking out, which may result in the text not appearing correctly in the final output.\rPlease review all master pages and ensure that overprint is disabled for any white text.",
+      "answer": "In the Adobe InDesign file, change the white text to a different color temporarily, then disable the <b>Overprint Fill</b> option. After that, switch the text color back to white. This ensures that the overprint setting is properly removed and the white text will knock out as expected in the final output.",
+      "tags": ["Overprint", "CMYK", "Overprint Fill", "InDesign"],
+      "images": [
+        {
+          "src": "./data/Images/Blm_04_1.png",
+          "alt": "CMYK White is overprinting (Text)",
+          "caption": "CMYK White is overprinting (Text)"
+        },
+        {
+          "src": "./data/Images/Blm_04_2.png",
+          "alt": "Remove overprint Fill (TextFrame)",
+          "caption": "Remove overprint Fill (TextFrame)"
+        }
+
+      ]
+    },
+    {
+      "question": "Mail received from Customer: Feedback on KI961S  (Title)\rThere is a hyphenation issue in the template for French and Spanish languages within the Adobe InDesign file.",
+      "answer": "I checked the Adobe InDesign file, and the language settings for French and Spanish have not been updated.\rPlease ensure that the correct language is applied to all styles in the application file.",
+      "tags": ["Hyphenation Setting", "Language", "InDesign"]
+    },
+    {
+      "question": "Word Count issue:\rThe word count is being extracted from a PDF as the input. However, the extracted word count includes elements such as the running head, folios, and page numbers, which should not be counted as part of the main content. The workflow involves taking the PDF as input and generating the word count output in an Excel file, but the inclusion of these extra elements leads to inaccurate word counts.",
+      "answer": "Now, the input is an Adobe InDesign file, and the tool has been updated to get the word count directly from InDesign <b>without including page numbers or folios</b>.\rInput: InDesign\rOuptut: .csv",
+      "tags": ["Word Count", "InDesign", "PDF"],
+      "images": [
+        
+      ]
+    },
+    {
+      "question": "Table Issue:\rThe table in the Adobe InDesign file is not flowing properly. When attempting to adjust or edit the table, the file hangs and, in some cases, causes InDesign to quit unexpectedly.",
+      "answer": "The table font size was reduced, which allowed the text to flow properly in the Adobe InDesign file.",
+      "tags": ["Table", "Overset", "TextFlow"]
+    },
+    {
+      "question": "XML Export issue:\rThe XML Exporter tool is not running properly. When executed in Adobe InDesign, the application quits unexpectedly, and the output is not generated, when processing multiple files continuously.",
+      "answer": "The XPath//attributes vary between elements, which is causing Adobe InDesign to quit unexpectedly during processing. Please correct the document structure and then run the tool in Adobe InDesign.",
+      "tags": ["XML Export", "InDesign", "XPath"],
+      "images": [
+        
+      ]
+    },
+    {
+      "question": "1295 title not running for iAutopage plugin\rThe file was imported into Adobe InDesign, but the images were not placed.",
+      "answer": "There is a problem with the images. Please <b>save all the images again</b> and then run the tool.",
+      "tags": ["iAutoPage", "InDesign", "Images"]
+    },
+    {
+      "question": "Multiple Output Tool:\rTOC links are not appearing in the output PDF.",
+      "answer": "Please correct the XML structure before running the tool. Currently, there are two paragraphs within the same tag.\rIn InDesign, hyperlinks cannot be applied to part of an XML element.\rThe full XML element must be selected.\rOtherwise, this error occurs:\r<i>\"Cannot create hyperlink or cross-reference. The text selection includes only the opening or closing tag of an XML tag pair. Please select the entire XML element.\"</i>",
+      "tags": ["InDesign", "XML Structure", "TOC links"],
+      "images": [
+        
+      ]
+    },
+    {
+      "question": "Issue: Character Mismatch in InDesign After Importing Word File.\rIn the MS Word file, the font Segoe UI Historic is used. However, when importing the Word file into InDesign, certain characters are not displaying correctly and appear mismatched.",
+      "answer": "•\tWhile checking the input Word file, identify the characters that are not supported by Times New Roman.\r•\tReplace or assign a compatible font for those specific characters.\r•\tCalibri font has been tested and found to support these characters correctly.",
+      "tags": ["catalogue", "isbn", "data"],
+      "images": [
+        {
+          "src": "./data/Images/Blm_11_1.png",
+          "alt": "Character Mismatch in InDesign After Importing Word File. 'Times New Roman' font not supported.",
+          "caption": "Character Mismatch in InDesign After Importing Word File. 'Times New Roman' font not supported."
+        },
+        {
+          "src": "./data/Images/Blm_11_2.png",
+          "alt": "'Calibri' font has been tested and found to support these characters correctly.",
+          "caption": "'Calibri' font has been tested and found to support these characters correctly."
+        }
+      ]
+    },
+    {
+      "question": "Issue: Hebrew Font and Main Text Font Compatibility\r•\tThe Hebrew font should use New Jerusalem. The author has used an ASCII version of this which is not ideal but will need to be used as it seems that there is no usable Unicode alternative. Please could you advise if you will be able to use it?\r•\tThe main text font should be Baskerville (the sample uses Adobe Caslon which doesn’t contain all of the characters needed).",
+      "answer": "Apply the New Jerusalem font specifically to the Hebrew text in the Word document, even if it is ASCII-based, to ensure correct visual rendering.\r•\tRetain this approach since no proper Unicode alternative is currently available.\r•\tAfter applying the correct fonts, import the Word document into InDesign and verify that:\r•\tHebrew text displays correctly\r•\tAll required characters are properly rendered\r•\tNo font-related mismatches occur",
+      "tags": [
+        "orders",
+        "fulfilment",
+        "evidence"
+      ],
+      "images": []
+    },
+    {
+      "question": "While running iAutoPage, an error occurs due to an incorrect hyperlink format in the XML. The link is written as:\r<a href=http:www.integra.com>\rThis format is invalid because it is missing the proper protocol syntax and required slashes.",
+      "answer": "Update the hyperlink to include the correct protocol and structure. It should be written as:\r<a href=\"https:www.integra.com\">\rEnsure that:\r•\tThe protocol (https://) is properly included.\r•\tDouble forward slashes (//) are present after https:.\r•\tThe URL is enclosed within quotation marks.",
+      "tags": [
+        "catalogue",
+        "isbn",
+        "data"
+      ],
+      "images": [
+        {
+          "src": "./data/Images/Blm_13.png",
+          "alt": "Character Mismatch in InDesign After Importing Word File. 'Times New Roman' font not supported.",
+          "caption": "Character Mismatch in InDesign After Importing Word File. 'Times New Roman' font not supported."
+        }
+      ]
+    }
+  ]
+}
